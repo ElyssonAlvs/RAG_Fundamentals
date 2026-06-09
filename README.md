@@ -40,5 +40,3 @@ Implementações para aferição qualitativa do sistema utilizando a metodologia
 *   `rag_cross_encoder.py`: Camada de reranking para alta precisão.
 *   `rag_assessment.py`: Pipeline de avaliação em nuvem.
 *   `rag_assessment_local.py`: Pipeline de avaliação local (Ollama).
-
-Este repositório serve como uma fundação técnica para engenheiros de IA que buscam implementar sistemas RAG robustos, escaláveis e verificáveis.
